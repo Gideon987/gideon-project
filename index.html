@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gideon Profile</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+
+  animation: fadeIn 1s ease-in-out;
+  transition: 0.3s;
+}
+
+/* CARD HOVER EFFECT */
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* NAME */
+h1 {
+  color: darkblue;
+  font-size: 32px;
+}
+
+/* TYPING EFFECT */
+.typing {
+  width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid black;
+  animation: typing 3s steps(20) forwards, blink 0.7s infinite;
+  margin: auto;
+  font-size: 20px;
+  color: #333;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 220px }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+
+/* BUTTON */
+.btn {
+  display: block;
+  margin: 15px auto;
+  width: 85%;
+  padding: 12px;
+  background: green;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.3s;
+
+  box-shadow: 0px 0px 15px rgba(0,255,0,0.7);
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+  transform: scale(1.08);
+  background: darkgreen;
+}
+.skill {
+  background: #ddd;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.html {
+  width: 80%;
+  background: red;
+  color: white;
+  padding: 5px;
+}
+
+.css {
+  width: 60%;
+  background: blue;
+  color: white;
+  padding: 5px;
+}
+
+.js {
+  width: 30%;
+  background: orange;
+  color: black;
+  padding: 5px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+  <h1>Gideon</h1>
+
+  <h2 class="typing">Web Developer 💻</h2>
+
+  <h3>About Me</h3>
+  <p>I am learning tech and building my future in programming 💻</p>
+
+  <h3>My Goal</h3>
+  <p>I will be successful in life 💪</p>
+<h3>My Skills</h3>
+
+<p>HTML</p>
+<div class="skill">
+  <div class="html">80%</div>
+</div>
+
+<p>CSS</p>
+<div class="skill">
+  <div class="css">60%</div>
+</div>
+
+<p>Learning JavaScript</p>
+<div class="skill">
+  <div class="js">30%</div>
+</div>
+  <a class="btn"
+     href="https://wa.me/2349137023514"
+     target="_blank">
+     Chat Me on WhatsApp
+  </a>
+
+</div>
+
+</body>
+</html>
